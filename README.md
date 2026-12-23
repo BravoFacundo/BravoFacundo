@@ -8,4 +8,4 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-stack-dark.svg"><img src="assets/title-stack-light.svg" height="34" alt="Stack"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-v3-dark.svg"><img src="assets/stack-v3-light.svg" height="36" alt="Unity · Unreal Engine · C# · Figma · React · Next.js · p5.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-v3-dark.svg"><img src="assets/stack-v3-light.svg" height="36" alt="Unity · Unreal Engine · C# · Godot · Figma · React · Next.js · p5.js · Vuforia AR"></picture>
